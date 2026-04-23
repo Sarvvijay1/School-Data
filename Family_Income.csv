@@ -1,0 +1,1020 @@
+﻿Roll_No,Name,Income_Code,Family_income,Wealth_Category
+1001,Aaliyah,17,95000,Rich
+1002,Aarav,4,30000,Poor
+1003,Aaron,4,30000,Poor
+1004,Abel,15,85000,Rich
+1005,Abigail,9,55000,Middle Class
+1006,Ace,1,15000,Poor
+1007,Ada,17,95000,Rich
+1008,Adam,6,40000,Middle Class
+1009,Addison,14,80000,Rich
+1010,Adelaide,11,65000,Rich
+1011,Adeline,9,55000,Middle Class
+1012,Adira,7,45000,Middle Class
+1013,Aditi,10,60000,Rich
+1014,Aditya,2,20000,Poor
+1015,Adonis,11,65000,Rich
+1016,Adrian,18,100000,Rich
+1017,Adriana,18,100000,Rich
+1018,Adriel,4,30000,Poor
+1019,Aelin,14,80000,Rich
+1020,Agastya,13,75000,Rich
+1021,Ahmed,1,15000,Poor
+1022,Aidan,18,100000,Rich
+1023,Aiden,7,45000,Middle Class
+1024,Aisha,8,50000,Middle Class
+1025,Akira,4,30000,Poor
+1026,Alaia,14,80000,Rich
+1027,Alaina,15,85000,Rich
+1028,Alan,6,40000,Middle Class
+1029,Alana,1,15000,Poor
+1030,Alani,10,60000,Rich
+1031,Alanna,14,80000,Rich
+1032,Alba,1,15000,Poor
+1033,Alden,7,45000,Middle Class
+1034,Alease,13,75000,Rich
+1035,Aleena,3,25000,Poor
+1036,Alessia,8,50000,Middle Class
+1037,Alex,2,20000,Poor
+1038,Alexander,6,40000,Middle Class
+1039,Alexandra,1,15000,Poor
+1040,Alexis,17,95000,Rich
+1041,Alfie,15,85000,Rich
+1042,Ali,8,50000,Middle Class
+1043,Alia,10,60000,Rich
+1044,Alice,15,85000,Rich
+1045,Alicia,17,95000,Rich
+1046,Alina,4,30000,Poor
+1047,Aliyah,9,55000,Middle Class
+1048,Aliza,18,100000,Rich
+1049,Allison,18,100000,Rich
+1050,Alma,3,25000,Poor
+1051,Alora,14,80000,Rich
+1052,Aloysius,2,20000,Poor
+1053,Althea,4,30000,Poor
+1054,Alyssa,3,25000,Poor
+1055,Amado,15,85000,Rich
+1056,Aman,10,60000,Rich
+1057,Amanda,15,85000,Rich
+1058,Amani,5,35000,Middle Class
+1059,Amara,4,30000,Poor
+1060,Amari,4,30000,Poor
+1061,Amaris,7,45000,Middle Class
+1062,Amaya,1,15000,Poor
+1063,Amber,18,100000,Rich
+1064,Ambrose,4,30000,Poor
+1065,Amelia,10,60000,Rich
+1066,Amina,18,100000,Rich
+1067,Amir,4,30000,Poor
+1068,Amira,17,95000,Rich
+1069,Amora,2,20000,Poor
+1070,Amos,14,80000,Rich
+1071,Amy,6,40000,Middle Class
+1072,Amyra,2,20000,Poor
+1073,Anais,2,20000,Poor
+1074,Anastasia,11,65000,Rich
+1075,Anaya,6,40000,Middle Class
+1076,Ancient Baby Names,6,40000,Middle Class
+1077,Andrea,9,55000,Middle Class
+1078,Andrew,6,40000,Middle Class
+1079,Angel,7,45000,Middle Class
+1080,Angela,5,35000,Middle Class
+1081,Anika,4,30000,Poor
+1082,Anita,10,60000,Rich
+1083,Ann,8,50000,Middle Class
+1084,Anna,5,35000,Middle Class
+1085,Annabelle,9,55000,Middle Class
+1086,Annalise,2,20000,Poor
+1087,Anne,16,90000,Rich
+1088,Annie,7,45000,Middle Class
+1089,Anora,16,90000,Rich
+1090,Anthony,2,20000,Poor
+1091,Anya,8,50000,Middle Class
+1092,Aoife,9,55000,Middle Class
+1093,Apollo,4,30000,Poor
+1094,Arabella,16,90000,Rich
+1095,Archer,12,70000,Rich
+1096,Archie,5,35000,Middle Class
+1097,Arden,14,80000,Rich
+1098,Ares,4,30000,Poor
+1099,Ari,7,45000,Middle Class
+1100,Aria,18,100000,Rich
+1101,Arian,12,70000,Rich
+1102,Ariana,3,25000,Poor
+1103,Arianna,9,55000,Middle Class
+1104,Ariel,7,45000,Middle Class
+1105,Ariella,3,25000,Poor
+1106,Aries Baby Names,4,30000,Poor
+1107,Aris,5,35000,Middle Class
+1108,Arlo,17,95000,Rich
+1109,Armani,13,75000,Rich
+1110,Artemis,8,50000,Middle Class
+1111,Arthur,12,70000,Rich
+1112,Arya,2,20000,Poor
+1113,Aryan,7,45000,Middle Class
+1114,Asa,18,100000,Rich
+1115,Ash,12,70000,Rich
+1116,Asha,9,55000,Middle Class
+1117,Asher,6,40000,Middle Class
+1118,Ashley,1,15000,Poor
+1119,Ashton,4,30000,Poor
+1120,Aspen,17,95000,Rich
+1121,Aster,5,35000,Middle Class
+1122,Astrid,17,95000,Rich
+1123,Atharv,16,90000,Rich
+1124,Athena,8,50000,Middle Class
+1125,Atlas,16,90000,Rich
+1126,Atticus,14,80000,Rich
+1127,Aubrey,14,80000,Rich
+1128,Audrey,4,30000,Poor
+1129,August,3,25000,Poor
+1130,Aura,8,50000,Middle Class
+1131,Aurelia,10,60000,Rich
+1132,Aurora,7,45000,Middle Class
+1133,Austin,18,100000,Rich
+1134,Autumn,14,80000,Rich
+1135,Ava,14,80000,Rich
+1136,Avery,16,90000,Rich
+1137,Avi,7,45000,Middle Class
+1138,Avyaan,8,50000,Middle Class
+1139,Axel,12,70000,Rich
+1140,Aya,16,90000,Rich
+1141,Ayaan,12,70000,Rich
+1142,Ayan,16,90000,Rich
+1143,Ayana,12,70000,Rich
+1144,Ayden,15,85000,Rich
+1145,Ayesha,13,75000,Rich
+1146,Ayla,8,50000,Middle Class
+1147,Ayra,11,65000,Rich
+1148,Azalea,5,35000,Middle Class
+1149,Azaria,12,70000,Rich
+1150,Azariah,15,85000,Rich
+1151,Aziel,15,85000,Rich
+1152,Azrael,10,60000,Rich
+1153,Azriel,5,35000,Middle Class
+1154,Baby Boy Names Ending in Y,2,20000,Poor
+1155,Baby Names That Mean “God Answers”,4,30000,Poor
+1156,Bailey,2,20000,Poor
+1157,Banks,17,95000,Rich
+1158,Barbara,10,60000,Rich
+1159,Barrett,10,60000,Rich
+1160,Beatrice,10,60000,Rich
+1161,Beau,9,55000,Middle Class
+1162,Beckett,17,95000,Rich
+1163,Bella,6,40000,Middle Class
+1164,Benjamin,8,50000,Middle Class
+1165,Bennett,11,65000,Rich
+1166,Bianca,17,95000,Rich
+1167,Biblical Baby Names,5,35000,Middle Class
+1168,Blair,4,30000,Poor
+1169,Blake,13,75000,Rich
+1170,Bo,12,70000,Rich
+1171,Bodhi,12,70000,Rich
+1172,Bodie,11,65000,Rich
+1173,Bonnie,1,15000,Poor
+1174,Brandon,7,45000,Middle Class
+1175,Brayden,4,30000,Poor
+1176,Brian,12,70000,Rich
+1177,Brianna,14,80000,Rich
+1178,Briar,18,100000,Rich
+1179,Brielle,12,70000,Rich
+1180,Brody,4,30000,Poor
+1181,Brooke,10,60000,Rich
+1182,Brooklyn,4,30000,Poor
+1183,Brooks,14,80000,Rich
+1184,Bruce,8,50000,Middle Class
+1185,Bruno,14,80000,Rich
+1186,Bryce,13,75000,Rich
+1187,Brynn,6,40000,Middle Class
+1188,Cade,1,15000,Poor
+1189,Caden,5,35000,Middle Class
+1190,Cain,15,85000,Rich
+1191,Caleb,5,35000,Middle Class
+1192,Callahan,18,100000,Rich
+1193,Callan,11,65000,Rich
+1194,Callen,13,75000,Rich
+1195,Callie,5,35000,Middle Class
+1196,Calliope,11,65000,Rich
+1197,Callum,14,80000,Rich
+1198,Calvin,2,20000,Poor
+1199,Camden,8,50000,Middle Class
+1200,Cameron,2,20000,Poor
+1201,Camila,14,80000,Rich
+1202,Camilla,17,95000,Rich
+1203,Camille,14,80000,Rich
+1204,Capri,15,85000,Rich
+1205,Carmen,5,35000,Middle Class
+1206,Caroline,3,25000,Poor
+1207,Carson,16,90000,Rich
+1208,Carter,10,60000,Rich
+1209,Casey,18,100000,Rich
+1210,Casper,16,90000,Rich
+1211,Caspian,16,90000,Rich
+1212,Cassandra,13,75000,Rich
+1213,Cassian,1,15000,Poor
+1214,Cassius,6,40000,Middle Class
+1215,Catalina,2,20000,Poor
+1216,Catherine,8,50000,Middle Class
+1217,Cayden,16,90000,Rich
+1218,Cecilia,5,35000,Middle Class
+1219,Cedric,9,55000,Middle Class
+1220,Celeste,15,85000,Rich
+1221,Celia,12,70000,Rich
+1222,Celine,11,65000,Rich
+1223,Charles,2,20000,Poor
+1224,Charlie,18,100000,Rich
+1225,Charlotte,11,65000,Rich
+1226,Chase,1,15000,Poor
+1227,Check out these related baby names lists to discover more baby names.,1,15000,Poor
+1228,Check out these trending baby names lists to discover more baby names.,13,75000,Rich
+1229,Chelsea,2,20000,Poor
+1230,Chloe,17,95000,Rich
+1231,Christian,7,45000,Middle Class
+1232,Christina,5,35000,Middle Class
+1233,Christine,4,30000,Poor
+1234,Christopher,8,50000,Middle Class
+1235,Cillian,8,50000,Middle Class
+1236,Claire,5,35000,Middle Class
+1237,Clara,14,80000,Rich
+1238,Claudia,17,95000,Rich
+1239,Clementine,8,50000,Middle Class
+1240,Cleo,17,95000,Rich
+1241,Cody,6,40000,Middle Class
+1242,Cohen,11,65000,Rich
+1243,Cole,1,15000,Poor
+1244,Colette,13,75000,Rich
+1245,Colin,16,90000,Rich
+1246,Collins,11,65000,Rich
+1247,Colton,9,55000,Middle Class
+1248,Connor,17,95000,Rich
+1249,Cooper,13,75000,Rich
+1250,Cora,7,45000,Middle Class
+1251,Cordelia,18,100000,Rich
+1252,Cynthia,15,85000,Rich
+1253,Cyrus,14,80000,Rich
+1254,Dahlia,6,40000,Middle Class
+1255,Daisy,3,25000,Poor
+1256,Dakota,11,65000,Rich
+1257,Damian,14,80000,Rich
+1258,Damien,2,20000,Poor
+1259,Daniel,12,70000,Rich
+1260,Danielle,3,25000,Poor
+1261,Dante,16,90000,Rich
+1262,Daphne,1,15000,Poor
+1263,Darcy,5,35000,Middle Class
+1264,Darren,10,60000,Rich
+1265,David,6,40000,Middle Class
+1266,Dean,12,70000,Rich
+1267,Deborah,17,95000,Rich
+1268,Declan,16,90000,Rich
+1269,Delaney,1,15000,Poor
+1270,Delilah,2,20000,Poor
+1271,Desmond,10,60000,Rich
+1272,Devin,13,75000,Rich
+1273,Devon,3,25000,Poor
+1274,Dhruv,6,40000,Middle Class
+1275,Diana,4,30000,Poor
+1276,Diego,10,60000,Rich
+1277,Dominic,8,50000,Middle Class
+1278,Donald,5,35000,Middle Class
+1279,Dorian,7,45000,Middle Class
+1280,Dorothy,6,40000,Middle Class
+1281,Drew,9,55000,Middle Class
+1282,Dylan,16,90000,Rich
+1283,Easton,15,85000,Rich
+1284,Eden,7,45000,Middle Class
+1285,Edith,6,40000,Middle Class
+1286,Edward,17,95000,Rich
+1287,Edwin,15,85000,Rich
+1288,Effie,6,40000,Middle Class
+1289,Eileen,14,80000,Rich
+1290,Eira,16,90000,Rich
+1291,Elaine,3,25000,Poor
+1292,Eleanor,4,30000,Poor
+1293,Elena,16,90000,Rich
+1294,Eli,8,50000,Middle Class
+1295,Elia,11,65000,Rich
+1296,Elian,10,60000,Rich
+1297,Eliana,1,15000,Poor
+1298,Elianna,9,55000,Middle Class
+1299,Elias,2,20000,Poor
+1300,Elijah,13,75000,Rich
+1301,Elina,4,30000,Poor
+1302,Elio,13,75000,Rich
+1303,Elise,6,40000,Middle Class
+1304,Elisha,12,70000,Rich
+1305,Eliza,17,95000,Rich
+1306,Elizabeth,16,90000,Rich
+1307,Ella,17,95000,Rich
+1308,Elle,7,45000,Middle Class
+1309,Ellie,5,35000,Middle Class
+1310,Elliot,1,15000,Poor
+1311,Elliott,11,65000,Rich
+1312,Ellis,6,40000,Middle Class
+1313,Elodie,8,50000,Middle Class
+1314,Eloise,5,35000,Middle Class
+1315,Elon,16,90000,Rich
+1316,Elora,11,65000,Rich
+1317,Elsa,9,55000,Middle Class
+1318,Elsie,3,25000,Poor
+1319,Elyse,2,20000,Poor
+1320,Ember,18,100000,Rich
+1321,Emelia,6,40000,Middle Class
+1322,Emerson,14,80000,Rich
+1323,Emery,11,65000,Rich
+1324,Emil,13,75000,Rich
+1325,Emilia,14,80000,Rich
+1326,Emily,4,30000,Poor
+1327,Emma,6,40000,Middle Class
+1328,Emmanuel,18,100000,Rich
+1329,Emmett,7,45000,Middle Class
+1330,Emmy,12,70000,Rich
+1331,Emory,3,25000,Poor
+1332,Enoch,7,45000,Middle Class
+1333,Enzo,7,45000,Middle Class
+1334,Eric,8,50000,Middle Class
+1335,Erica,15,85000,Rich
+1336,Erin,12,70000,Rich
+1337,Esme,4,30000,Poor
+1338,Estelle,11,65000,Rich
+1339,Esther,11,65000,Rich
+1340,Ethan,18,100000,Rich
+1341,Etta,8,50000,Middle Class
+1342,Eva,6,40000,Middle Class
+1343,Evan,8,50000,Middle Class
+1344,Evander,13,75000,Rich
+1345,Evangeline,13,75000,Rich
+1346,Eve,10,60000,Rich
+1347,Evelyn,11,65000,Rich
+1348,Everest,15,85000,Rich
+1349,Everett,8,50000,Middle Class
+1350,Everly,16,90000,Rich
+1351,Evie,10,60000,Rich
+1352,Ezekiel,4,30000,Poor
+1353,Ezra,18,100000,Rich
+1354,Fallon,17,95000,Rich
+1355,Fatima,10,60000,Rich
+1356,Faye,2,20000,Poor
+1357,Felix,3,25000,Poor
+1358,Finley,5,35000,Middle Class
+1359,Finn,12,70000,Rich
+1360,Fiona,13,75000,Rich
+1361,Florence,12,70000,Rich
+1362,Flynn,7,45000,Middle Class
+1363,Frances,13,75000,Rich
+1364,Francesca,10,60000,Rich
+1365,Francis,5,35000,Middle Class
+1366,Frankie,17,95000,Rich
+1367,Freya,18,100000,Rich
+1368,Gabriel,18,100000,Rich
+1369,Gabriella,1,15000,Poor
+1370,Gabrielle,12,70000,Rich
+1371,Gael,5,35000,Middle Class
+1372,Gavin,5,35000,Middle Class
+1373,Gemma,11,65000,Rich
+1374,Genesis,12,70000,Rich
+1375,Genevieve,10,60000,Rich
+1376,George,1,15000,Poor
+1377,Georgia,9,55000,Middle Class
+1378,Gia,3,25000,Poor
+1379,Gianna,14,80000,Rich
+1380,Gideon,2,20000,Poor
+1381,Gigi,11,65000,Rich
+1382,Giovanni,13,75000,Rich
+1383,Giselle,9,55000,Middle Class
+1384,Grace,4,30000,Poor
+1385,Graham,10,60000,Rich
+1386,Grayson,14,80000,Rich
+1387,Griffin,12,70000,Rich
+1388,Guinevere,5,35000,Middle Class
+1389,Gwen,12,70000,Rich
+1390,Gwendolyn,15,85000,Rich
+1391,Hadassah,10,60000,Rich
+1392,Hadley,6,40000,Middle Class
+1393,Hailey,17,95000,Rich
+1394,Hallie,4,30000,Poor
+1395,Hamza,16,90000,Rich
+1396,Hana,12,70000,Rich
+1397,Hannah,1,15000,Poor
+1398,Harley,5,35000,Middle Class
+1399,Harlow,14,80000,Rich
+1400,Harper,10,60000,Rich
+1401,Harrison,10,60000,Rich
+1402,Harry,14,80000,Rich
+1403,Harvey,3,25000,Poor
+1404,Haven,18,100000,Rich
+1405,Hayden,7,45000,Middle Class
+1406,Hayes,11,65000,Rich
+1407,Hazel,1,15000,Poor
+1408,Heather,3,25000,Poor
+1409,Heidi,15,85000,Rich
+1410,Helen,12,70000,Rich
+1411,Helena,2,20000,Poor
+1412,Henry,15,85000,Rich
+1413,Hippie Baby Names,13,75000,Rich
+1414,Holly,14,80000,Rich
+1415,Hudson,16,90000,Rich
+1416,Hugo,18,100000,Rich
+1417,Hunter,10,60000,Rich
+1418,Ian,6,40000,Middle Class
+1419,Ida,13,75000,Rich
+1420,Idris,8,50000,Middle Class
+1421,Iliana,11,65000,Rich
+1422,Imani,9,55000,Middle Class
+1423,Imogen,16,90000,Rich
+1424,Inara,1,15000,Poor
+1425,Inaya,15,85000,Rich
+1426,Inayah,3,25000,Poor
+1427,India,14,80000,Rich
+1428,Indigo,15,85000,Rich
+1429,Ira,13,75000,Rich
+1430,Irene,5,35000,Middle Class
+1431,Iris,9,55000,Middle Class
+1432,Isa,6,40000,Middle Class
+1433,Isaac,1,15000,Poor
+1434,Isabel,2,20000,Poor
+1435,Isabella,8,50000,Middle Class
+1436,Isabelle,13,75000,Rich
+1437,Isaiah,15,85000,Rich
+1438,Isha,9,55000,Middle Class
+1439,Ishaan,6,40000,Middle Class
+1440,Isla,15,85000,Rich
+1441,Israel,15,85000,Rich
+1442,Itzel,8,50000,Middle Class
+1443,Ivan,14,80000,Rich
+1444,Ivy,1,15000,Poor
+1445,Jace,9,55000,Middle Class
+1446,Jack,4,30000,Poor
+1447,Jackson,14,80000,Rich
+1448,Jacob,6,40000,Middle Class
+1449,Jacqueline,11,65000,Rich
+1450,Jade,9,55000,Middle Class
+1451,Jaden,14,80000,Rich
+1452,Jai,13,75000,Rich
+1453,Jake,5,35000,Middle Class
+1454,Jalen,16,90000,Rich
+1455,James,16,90000,Rich
+1456,Jamie,2,20000,Poor
+1457,Jane,12,70000,Rich
+1458,Jared,14,80000,Rich
+1459,Jasmine,5,35000,Middle Class
+1460,Jason,2,20000,Poor
+1461,Jasper,7,45000,Middle Class
+1462,Jax,3,25000,Poor
+1463,Jaxon,11,65000,Rich
+1464,Jay,14,80000,Rich
+1465,Jayce,17,95000,Rich
+1466,Jayden,5,35000,Middle Class
+1467,Jaylen,1,15000,Poor
+1468,Jean,1,15000,Poor
+1469,Jedidiah,12,70000,Rich
+1470,Jeffrey,10,60000,Rich
+1471,Jemma,16,90000,Rich
+1472,Jenna,10,60000,Rich
+1473,Jennifer,15,85000,Rich
+1474,Jenny,7,45000,Middle Class
+1475,Jensen,5,35000,Middle Class
+1476,Jeremiah,8,50000,Middle Class
+1477,Jeremy,3,25000,Poor
+1478,Jericho,7,45000,Middle Class
+1479,Jesse,17,95000,Rich
+1480,Jessica,12,70000,Rich
+1481,Jett,7,45000,Middle Class
+1482,Joanna,1,15000,Poor
+1483,Joaquin,10,60000,Rich
+1484,Joel,10,60000,Rich
+1485,John,15,85000,Rich
+1486,Jonah,6,40000,Middle Class
+1487,Jonathan,9,55000,Middle Class
+1488,Jordan,8,50000,Middle Class
+1489,Jose,17,95000,Rich
+1490,Joseph,8,50000,Middle Class
+1491,Josephine,4,30000,Poor
+1492,Joshua,15,85000,Rich
+1493,Josiah,6,40000,Middle Class
+1494,Josie,14,80000,Rich
+1495,Joyce,5,35000,Middle Class
+1496,Judah,3,25000,Poor
+1497,Jude,10,60000,Rich
+1498,Julia,14,80000,Rich
+1499,Julian,11,65000,Rich
+1500,Julie,13,75000,Rich
+1501,Juliet,16,90000,Rich
+1502,Juliette,15,85000,Rich
+1503,June,4,30000,Poor
+1504,Juniper,8,50000,Middle Class
+1505,Juno,3,25000,Poor
+1506,Justin,1,15000,Poor
+1507,Kade,18,100000,Rich
+1508,Kaden,10,60000,Rich
+1509,Kael,7,45000,Middle Class
+1510,Kai,5,35000,Middle Class
+1511,Kaia,9,55000,Middle Class
+1512,Kaiden,6,40000,Middle Class
+1513,Kaira,4,30000,Poor
+1514,Kairo,14,80000,Rich
+1515,Kaleb,12,70000,Rich
+1516,Kali,8,50000,Middle Class
+1517,Kane,10,60000,Rich
+1518,Kara,4,30000,Poor
+1519,Karen,12,70000,Rich
+1520,Kate,9,55000,Middle Class
+1521,Katherine,9,55000,Middle Class
+1522,Kaya,11,65000,Rich
+1523,Kayden,11,65000,Rich
+1524,Kayla,7,45000,Middle Class
+1525,Kaylee,13,75000,Rich
+1526,Keira,13,75000,Rich
+1527,Kelly,12,70000,Rich
+1528,Kenji,3,25000,Poor
+1529,Kennedy,4,30000,Poor
+1530,Kenneth,16,90000,Rich
+1531,Kevin,17,95000,Rich
+1532,Keziah,1,15000,Poor
+1533,Khari,18,100000,Rich
+1534,Kiaan,2,20000,Poor
+1535,Kian,12,70000,Rich
+1536,Kiana,2,20000,Poor
+1537,Kiara,12,70000,Rich
+1538,Kiera,5,35000,Middle Class
+1539,Kieran,17,95000,Rich
+1540,Killian,18,100000,Rich
+1541,Kinsley,5,35000,Middle Class
+1542,Kira,6,40000,Middle Class
+1543,Kit,1,15000,Poor
+1544,Knox,16,90000,Rich
+1545,Koa,8,50000,Middle Class
+1546,Koda,1,15000,Poor
+1547,Kyle,10,60000,Rich
+1548,Kylie,13,75000,Rich
+1549,Kylo,14,80000,Rich
+1550,Kyra,6,40000,Middle Class
+1551,Kyrie,9,55000,Middle Class
+1552,Lachlan,18,100000,Rich
+1553,Lael,15,85000,Rich
+1554,Lainey,14,80000,Rich
+1555,Lana,3,25000,Poor
+1556,Landon,9,55000,Middle Class
+1557,Lane,15,85000,Rich
+1558,Lara,16,90000,Rich
+1559,Laura,12,70000,Rich
+1560,Lauren,17,95000,Rich
+1561,Lawrence,17,95000,Rich
+1562,Layla,4,30000,Poor
+1563,Lea,1,15000,Poor
+1564,Leah,13,75000,Rich
+1565,Lee,14,80000,Rich
+1566,Leia,12,70000,Rich
+1567,Leighton,10,60000,Rich
+1568,Leila,4,30000,Poor
+1569,Leilani,12,70000,Rich
+1570,Lena,8,50000,Middle Class
+1571,Lennon,15,85000,Rich
+1572,Lennox,9,55000,Middle Class
+1573,Lenora,14,80000,Rich
+1574,Leo,11,65000,Rich
+1575,Leon,3,25000,Poor
+1576,Leona,2,20000,Poor
+1577,Leonardo,17,95000,Rich
+1578,Leslie,10,60000,Rich
+1579,Levi,15,85000,Rich
+1580,Lewis,4,30000,Poor
+1581,Lexi,14,80000,Rich
+1582,Lia,8,50000,Middle Class
+1583,Liam,2,20000,Poor
+1584,Lian,6,40000,Middle Class
+1585,Liana,16,90000,Rich
+1586,Lila,9,55000,Middle Class
+1587,Lilah,11,65000,Rich
+1588,Lilia,15,85000,Rich
+1589,Lilian,7,45000,Middle Class
+1590,Liliana,5,35000,Middle Class
+1591,Lilith,17,95000,Rich
+1592,Lillian,4,30000,Poor
+1593,Lilly,15,85000,Rich
+1594,Lily,4,30000,Poor
+1595,Lina,9,55000,Middle Class
+1596,Lincoln,11,65000,Rich
+1597,Linda,16,90000,Rich
+1598,Lisa,3,25000,Poor
+1599,Liv,13,75000,Rich
+1600,Liya,9,55000,Middle Class
+1601,Logan,7,45000,Middle Class
+1602,Lola,5,35000,Middle Class
+1603,Lorelei,5,35000,Middle Class
+1604,Lorenzo,14,80000,Rich
+1605,Lorraine,16,90000,Rich
+1606,Lottie,1,15000,Poor
+1607,Lou,3,25000,Poor
+1608,Louie,2,20000,Poor
+1609,Louis,13,75000,Rich
+1610,Louise,8,50000,Middle Class
+1611,Luca,7,45000,Middle Class
+1612,Lucas,5,35000,Middle Class
+1613,Lucia,5,35000,Middle Class
+1614,Lucian,2,20000,Poor
+1615,Lucien,10,60000,Rich
+1616,Lucy,1,15000,Poor
+1617,Luka,5,35000,Middle Class
+1618,Luke,1,15000,Poor
+1619,Lumi,18,100000,Rich
+1620,Luna,9,55000,Middle Class
+1621,Lydia,2,20000,Poor
+1622,Lyla,5,35000,Middle Class
+1623,Lynn,6,40000,Middle Class
+1624,Lyra,3,25000,Poor
+1625,Mabel,4,30000,Poor
+1626,Mackenzie,9,55000,Middle Class
+1627,Maddox,15,85000,Rich
+1628,Madeleine,9,55000,Middle Class
+1629,Madeline,3,25000,Poor
+1630,Madelyn,1,15000,Poor
+1631,Madison,2,20000,Poor
+1632,Mae,8,50000,Middle Class
+1633,Maeve,8,50000,Middle Class
+1634,Maggie,13,75000,Rich
+1635,Magnus,3,25000,Poor
+1636,Maia,8,50000,Middle Class
+1637,Maisie,8,50000,Middle Class
+1638,Malachi,15,85000,Rich
+1639,Malakai,14,80000,Rich
+1640,Malcolm,14,80000,Rich
+1641,Malia,2,20000,Poor
+1642,Malik,5,35000,Middle Class
+1643,Mallory,3,25000,Poor
+1644,Mara,4,30000,Poor
+1645,Marcel,17,95000,Rich
+1646,Marco,1,15000,Poor
+1647,Marcus,10,60000,Rich
+1648,Maren,4,30000,Poor
+1649,Margaret,10,60000,Rich
+1650,Margot,2,20000,Poor
+1651,Mari,12,70000,Rich
+1652,Maria,4,30000,Poor
+1653,Mariah,4,30000,Poor
+1654,Marie,14,80000,Rich
+1655,Marina,9,55000,Middle Class
+1656,Mark,4,30000,Poor
+1657,Marley,7,45000,Middle Class
+1658,Marlowe,13,75000,Rich
+1659,Martin,18,100000,Rich
+1660,Mary,15,85000,Rich
+1661,Maryam,17,95000,Rich
+1662,Mason,5,35000,Middle Class
+1663,Mateo,5,35000,Middle Class
+1664,Mathias,17,95000,Rich
+1665,Matilda,6,40000,Middle Class
+1666,Matteo,5,35000,Middle Class
+1667,Matthew,2,20000,Poor
+1668,Maverick,16,90000,Rich
+1669,Max,14,80000,Rich
+1670,Maximus,18,100000,Rich
+1671,Maxwell,12,70000,Rich
+1672,May,3,25000,Poor
+1673,Maya,6,40000,Middle Class
+1674,Megan,15,85000,Rich
+1675,Mei,12,70000,Rich
+1676,Melanie,9,55000,Middle Class
+1677,Melina,1,15000,Poor
+1678,Melissa,9,55000,Middle Class
+1679,Melody,3,25000,Poor
+1680,Mia,13,75000,Rich
+1681,Micah,17,95000,Rich
+1682,Michael,15,85000,Rich
+1683,Michelle,18,100000,Rich
+1684,Miguel,14,80000,Rich
+1685,Mika,16,90000,Rich
+1686,Mila,6,40000,Middle Class
+1687,Milan,15,85000,Rich
+1688,Miles,15,85000,Rich
+1689,Millennial Baby Names,12,70000,Rich
+1690,Millie,8,50000,Middle Class
+1691,Milo,17,95000,Rich
+1692,Milton,5,35000,Middle Class
+1693,Mimi,1,15000,Poor
+1694,Mina,11,65000,Rich
+1695,Mira,9,55000,Middle Class
+1696,Miriam,13,75000,Rich
+1697,Misha,6,40000,Middle Class
+1698,Molly,2,20000,Poor
+1699,Mona,3,25000,Poor
+1700,Monica,14,80000,Rich
+1701,Morgan,18,100000,Rich
+1702,Muhammad,15,85000,Rich
+1703,Murphy,13,75000,Rich
+1704,Mya,10,60000,Rich
+1705,Myla,3,25000,Poor
+1706,Myles,3,25000,Poor
+1707,Myra,6,40000,Middle Class
+1708,Nadia,12,70000,Rich
+1709,Nala,5,35000,Middle Class
+1710,Nancy,3,25000,Poor
+1711,Naomi,16,90000,Rich
+1712,Nash,8,50000,Middle Class
+1713,Natalia,9,55000,Middle Class
+1714,Natalie,18,100000,Rich
+1715,Natasha,18,100000,Rich
+1716,Nathan,13,75000,Rich
+1717,Nathaniel,15,85000,Rich
+1718,Naya,9,55000,Middle Class
+1719,Nellie,18,100000,Rich
+1720,Neo,1,15000,Poor
+1721,Nevaeh,8,50000,Middle Class
+1722,Neve,3,25000,Poor
+1723,Nia,2,20000,Poor
+1724,Nicholas,6,40000,Middle Class
+1725,Nico,1,15000,Poor
+1726,Nicole,4,30000,Poor
+1727,Nikita,1,15000,Poor
+1728,Niko,9,55000,Middle Class
+1729,Nila,6,40000,Middle Class
+1730,Nina,12,70000,Rich
+1731,Noa,13,75000,Rich
+1732,Noah,15,85000,Rich
+1733,Noel,9,55000,Middle Class
+1734,Noelle,6,40000,Middle Class
+1735,Nola,17,95000,Rich
+1736,Nolan,14,80000,Rich
+1737,Noor,2,20000,Poor
+1738,Nora,15,85000,Rich
+1739,Norah,2,20000,Poor
+1740,Nori,18,100000,Rich
+1741,Nova,8,50000,Middle Class
+1742,Nyla,1,15000,Poor
+1743,Nylah,9,55000,Middle Class
+1744,Nyx,11,65000,Rich
+1745,Oakley,2,20000,Poor
+1746,Octavia,1,15000,Poor
+1747,Odessa,2,20000,Poor
+1748,Odette,2,20000,Poor
+1749,Odin,2,20000,Poor
+1750,Olive,5,35000,Middle Class
+1751,Oliver,1,15000,Poor
+1752,Olivia,14,80000,Rich
+1753,Ollie,12,70000,Rich
+1754,Onyx,5,35000,Middle Class
+1755,Ophelia,12,70000,Rich
+1756,Oren,5,35000,Middle Class
+1757,Orion,2,20000,Poor
+1758,Oscar,8,50000,Middle Class
+1759,Otis,18,100000,Rich
+1760,Otto,13,75000,Rich
+1761,Owen,4,30000,Poor
+1762,Paige,10,60000,Rich
+1763,Paisley,15,85000,Rich
+1764,Paloma,11,65000,Rich
+1765,Parker,11,65000,Rich
+1766,Patricia,2,20000,Poor
+1767,Patrick,10,60000,Rich
+1768,Paul,15,85000,Rich
+1769,Penelope,13,75000,Rich
+1770,Penn,17,95000,Rich
+1771,Penny,5,35000,Middle Class
+1772,Persephone,18,100000,Rich
+1773,Peter,3,25000,Poor
+1774,Peyton,13,75000,Rich
+1775,Phoebe,4,30000,Poor
+1776,Phoenix,14,80000,Rich
+1777,Pia,2,20000,Poor
+1778,Piper,8,50000,Middle Class
+1779,Poetic Baby Names,10,60000,Rich
+1780,Poppy,4,30000,Poor
+1781,Priscilla,12,70000,Rich
+1782,Quincy,13,75000,Rich
+1783,Quinn,15,85000,Rich
+1784,Rachel,5,35000,Middle Class
+1785,Rae,9,55000,Middle Class
+1786,Raelynn,13,75000,Rich
+1787,Rafael,12,70000,Rich
+1788,Raiden,4,30000,Poor
+1789,Rain,17,95000,Rich
+1790,Raven,7,45000,Middle Class
+1791,Ray,17,95000,Rich
+1792,Raya,4,30000,Poor
+1793,Rayan,5,35000,Middle Class
+1794,Raymond,11,65000,Rich
+1795,Rayna,14,80000,Rich
+1796,Rayne,5,35000,Middle Class
+1797,Reagan,12,70000,Rich
+1798,Rebecca,7,45000,Middle Class
+1799,Reece,2,20000,Poor
+1800,Reese,10,60000,Rich
+1801,Reid,9,55000,Middle Class
+1802,Reign,9,55000,Middle Class
+1803,Related Baby Names Lists,16,90000,Rich
+1804,Remi,9,55000,Middle Class
+1805,Remington,11,65000,Rich
+1806,Remy,18,100000,Rich
+1807,Ren,6,40000,Middle Class
+1808,Renée,13,75000,Rich
+1809,Reuben,9,55000,Middle Class
+1810,Reya,3,25000,Poor
+1811,Reyansh,17,95000,Rich
+1812,Rhea,13,75000,Rich
+1813,Rhett,2,20000,Poor
+1814,Rhys,13,75000,Rich
+1815,Ria,9,55000,Middle Class
+1816,Rian,8,50000,Middle Class
+1817,Rich,6,40000,Middle Class
+1818,Richard,9,55000,Middle Class
+1819,Riley,9,55000,Middle Class
+1820,Rio,10,60000,Rich
+1821,Rita,1,15000,Poor
+1822,River,8,50000,Middle Class
+1823,Robert,16,90000,Rich
+1824,Robin,2,20000,Poor
+1825,Rocco,12,70000,Rich
+1826,Rohan,11,65000,Rich
+1827,Roman,16,90000,Rich
+1828,Rome,1,15000,Poor
+1829,Romi,18,100000,Rich
+1830,Romy,15,85000,Rich
+1831,Ronan,17,95000,Rich
+1832,Ronin,17,95000,Rich
+1833,Rory,18,100000,Rich
+1834,Rosalie,7,45000,Middle Class
+1835,Rose,18,100000,Rich
+1836,Rosemary,7,45000,Middle Class
+1837,Rosie,12,70000,Rich
+1838,Rowan,1,15000,Poor
+1839,Rowen,11,65000,Rich
+1840,Roy,8,50000,Middle Class
+1841,Ruben,2,20000,Poor
+1842,Ruby,3,25000,Poor
+1843,Rue,14,80000,Rich
+1844,Rumi,6,40000,Middle Class
+1845,Ruth,8,50000,Middle Class
+1846,Ryan,6,40000,Middle Class
+1847,Ryder,17,95000,Rich
+1848,Ryker,13,75000,Rich
+1849,Rylan,16,90000,Rich
+1850,Rylee,2,20000,Poor
+1851,Sabrina,18,100000,Rich
+1852,Sadie,16,90000,Rich
+1853,Sage,15,85000,Rich
+1854,Saige,2,20000,Poor
+1855,Salem,11,65000,Rich
+1856,Samantha,9,55000,Middle Class
+1857,Samara,13,75000,Rich
+1858,Samira,18,100000,Rich
+1859,Samuel,10,60000,Rich
+1860,Sana,18,100000,Rich
+1861,Sandra,10,60000,Rich
+1862,Santiago,18,100000,Rich
+1863,Saoirse,14,80000,Rich
+1864,Sara,12,70000,Rich
+1865,Sarah,2,20000,Poor
+1866,Sasha,11,65000,Rich
+1867,Savannah,18,100000,Rich
+1868,Sawyer,13,75000,Rich
+1869,Scarlett,6,40000,Middle Class
+1870,Scott,17,95000,Rich
+1871,Sean,13,75000,Rich
+1872,Sebastian,12,70000,Rich
+1873,Selah,14,80000,Rich
+1874,Selena,13,75000,Rich
+1875,Selene,11,65000,Rich
+1876,Serafina,3,25000,Poor
+1877,Seraphina,11,65000,Rich
+1878,Serena,6,40000,Middle Class
+1879,Seth,18,100000,Rich
+1880,Shane,9,55000,Middle Class
+1881,Shannon,15,85000,Rich
+1882,Sharon,18,100000,Rich
+1883,Shawn,10,60000,Rich
+1884,Shay,7,45000,Middle Class
+1885,Shea,7,45000,Middle Class
+1886,Shelby,2,20000,Poor
+1887,Shiloh,6,40000,Middle Class
+1888,Shiva,6,40000,Middle Class
+1889,Sia,16,90000,Rich
+1890,Siena,9,55000,Middle Class
+1891,Sienna,14,80000,Rich
+1892,Sierra,16,90000,Rich
+1893,Silas,10,60000,Rich
+1894,Simon,3,25000,Poor
+1895,Siobhan,11,65000,Rich
+1896,Sky,7,45000,Middle Class
+1897,Skye,6,40000,Middle Class
+1898,Skylar,7,45000,Middle Class
+1899,Skyler,7,45000,Middle Class
+1900,Sloan,14,80000,Rich
+1901,Sloane,16,90000,Rich
+1902,Sofia,16,90000,Rich
+1903,Sol,6,40000,Middle Class
+1904,Solana,15,85000,Rich
+1905,Soleil,3,25000,Poor
+1906,Solomon,6,40000,Middle Class
+1907,Sonny,10,60000,Rich
+1908,Sophia,13,75000,Rich
+1909,Sophie,9,55000,Middle Class
+1910,Soren,13,75000,Rich
+1911,Spencer,1,15000,Poor
+1912,Stella,6,40000,Middle Class
+1913,Stephanie,10,60000,Rich
+1914,Stephen,7,45000,Middle Class
+1915,Sterling,8,50000,Middle Class
+1916,Sullivan,5,35000,Middle Class
+1917,Summer,4,30000,Poor
+1918,Sunny,4,30000,Poor
+1919,Susan,11,65000,Rich
+1920,Sutton,16,90000,Rich
+1921,Sydney,10,60000,Rich
+1922,Sylas,2,20000,Poor
+1923,Sylvia,13,75000,Rich
+1924,Sylvie,18,100000,Rich
+1925,Tabitha,16,90000,Rich
+1926,Talia,1,15000,Poor
+1927,Tallulah,14,80000,Rich
+1928,Tamara,8,50000,Middle Class
+1929,Tanya,15,85000,Rich
+1930,Tara,11,65000,Rich
+1931,Tate,4,30000,Poor
+1932,Tatiana,17,95000,Rich
+1933,Tatum,1,15000,Poor
+1934,Taylor,7,45000,Middle Class
+1935,Teagan,3,25000,Poor
+1936,Teddy,14,80000,Rich
+1937,Teo,18,100000,Rich
+1938,Tessa,7,45000,Middle Class
+1939,Thalia,14,80000,Rich
+1940,Thea,14,80000,Rich
+1941,Theo,3,25000,Poor
+1942,Theodore,3,25000,Poor
+1943,Thiago,9,55000,Middle Class
+1944,Thomas,11,65000,Rich
+1945,Tiffany,8,50000,Middle Class
+1946,Timothy,6,40000,Middle Class
+1947,Tina,3,25000,Poor
+1948,Tinie,2,20000,Poor
+1949,Tobias,16,90000,Rich
+1950,Top 1000 Baby Names of 2022,2,20000,Poor
+1951,Top 1000 Baby Names of 2023,7,45000,Middle Class
+1952,Top 562 Baby Boy Names of 2025 (So Far),4,30000,Poor
+1953,Top 725 Baby Girl Names of 2025 (So Far),17,95000,Rich
+1954,Travis,13,75000,Rich
+1955,Trending Baby Names Lists,2,20000,Poor
+1956,Trevor,17,95000,Rich
+1957,Trisha,2,20000,Poor
+1958,Tristan,12,70000,Rich
+1959,Tyler,18,100000,Rich
+1960,Unique Baby Names,16,90000,Rich
+1961,Uriel,1,15000,Poor
+1962,Valentina,3,25000,Poor
+1963,Valerie,6,40000,Middle Class
+1964,Vance,7,45000,Middle Class
+1965,Vanessa,17,95000,Rich
+1966,Veda,11,65000,Rich
+1967,Vera,16,90000,Rich
+1968,Veronica,13,75000,Rich
+1969,Victor,12,70000,Rich
+1970,Victoria,6,40000,Middle Class
+1971,Vienna,11,65000,Rich
+1972,Vihaan,15,85000,Rich
+1973,Vincent,17,95000,Rich
+1974,Violet,14,80000,Rich
+1975,Vivian,1,15000,Poor
+1976,Vivienne,3,25000,Poor
+1977,Walker,12,70000,Rich
+1978,Walter,2,20000,Poor
+1979,Warren,18,100000,Rich
+1980,Waylon,11,65000,Rich
+1981,Wendy,10,60000,Rich
+1982,Wesley,8,50000,Middle Class
+1983,Weston,2,20000,Poor
+1984,Wilder,3,25000,Poor
+1985,Willa,18,100000,Rich
+1986,William,6,40000,Middle Class
+1987,Willow,16,90000,Rich
+1988,Winnie,4,30000,Poor
+1989,Winston,3,25000,Poor
+1990,Wren,10,60000,Rich
+1991,Wyatt,15,85000,Rich
+1992,Xander,6,40000,Middle Class
+1993,Xavier,7,45000,Middle Class
+1994,Ximena,9,55000,Middle Class
+1995,Yana,12,70000,Rich
+1996,Yara,3,25000,Poor
+1997,Yaretzi,13,75000,Rich
+1998,Yuki,14,80000,Rich
+1999,Yuna,7,45000,Middle Class
+2000,Yuri,12,70000,Rich
+2001,Yvonne,6,40000,Middle Class
+2002,Zachary,17,95000,Rich
+2003,Zahra,6,40000,Middle Class
+2004,Zain,14,80000,Rich
+2005,Zane,16,90000,Rich
+2006,Zara,1,15000,Poor
+2007,Zariah,5,35000,Middle Class
+2008,Zayan,7,45000,Middle Class
+2009,Zayn,12,70000,Rich
+2010,Zayne,9,55000,Middle Class
+2011,Zelda,11,65000,Rich
+2012,Zephyr,13,75000,Rich
+2013,Zia,2,20000,Poor
+2014,Zion,17,95000,Rich
+2015,Zoe,17,95000,Rich
+2016,Zoey,13,75000,Rich
+2017,Zola,1,15000,Poor
+2018,Zora,12,70000,Rich
+2019,Zuri,12,70000,Rich
